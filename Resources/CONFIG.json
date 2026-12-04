@@ -1,0 +1,89 @@
+{
+  "GlobalDevelopers": [],
+  "DefaultGuildTemplate": {
+    "guild_id": 0,
+    "MAIN_COLOR": 11495919,
+    "PREMIUM_COLOR": 16767759,
+    "Premium": [],
+    "Categories": {
+      "MasterTickets": 0,
+      "Audit": 0
+    },
+    "Channels": {
+      "General": 0,
+      "Offtop": 0,
+      "RpProfile": 0,
+      "RpProfileCringe": 0,
+      "RpGeneral": 0,
+      "RegisteredCharacter": 0,
+      "Commands": 0,
+      "Changelog": 0,
+      "ModerationLogs": 0,
+      "RpLogs": 0,
+      "CharacterLogs": 0,
+      "StaffMembers": 0,
+      "MasterTickets": 0
+    },
+    "Roles": {
+      "Staff": 0,
+      "Moderator": 0,
+      "Helper": 0,
+      "Anketolog": 0,
+      "Master": 0,
+      "OnCheking": 0,
+      "Roleplayer": 0,
+      "RpBlock": 0,
+      "Mute": 0,
+      "AntiRpBlock": 0,
+      "RpTrusted": 0,
+      "SponsorAssistant": 0,
+      "SponsorRightHand": 0
+    },
+    "StaffServer": {
+      "guild_id": 0,
+      "Channels": {
+        "ModeratorPing": 0,
+        "HelperPing": 0,
+        "AnketologPing": 0,
+        "MasterPing": 0
+      },
+      "Roles": {
+        "ModeratorPing": 0,
+        "HelperPing": 0,
+        "AnketologPing": 0,
+        "MasterPing": 0
+      }
+    },
+    "Ids": {
+      "BlockAlertChannel": 0,
+      "BlockAlertRole1": 0,
+      "BlockAlertRole2": 0,
+      "CharacterIndexChannel": 0,
+      "DeveloperUser": 0,
+      "KeywordGameChannel": 0,
+      "KeywordSourceChannel": 0,
+      "ReactionChannel": 0,
+      "ReactionMessage": 0,
+      "ReactionThread": 0,
+      "SecondSlotRole": 0,
+      "StaffStatisticsChannel": 0,
+      "TagModeratorUser": 0,
+      "ThirdSlotRole": 0,
+      "ValentineChannel": 0
+    },
+    "Links": {
+      "CrossoverRules": "",
+      "ProfileForm": "",
+      "CrossoverDetails": "",
+      "TicketGuidelines": "",
+      "Arrival": "",
+      "WelcomeGuide1": "",
+      "WelcomeGuide2": "",
+      "Door": ""
+    },
+    "Emoji": {
+      "Coin": "🪙",
+      "Denied": "😆"
+    }
+  }
+}
